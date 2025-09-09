@@ -1,0 +1,12 @@
+/*
+** my.h
+** File description:
+** the main header file
+*/
+
+#ifndef CHECK
+    #define CHECK 0
+    #include "proto.h"
+    #include "structure.h"
+    #include "libra.h"
+#endif
